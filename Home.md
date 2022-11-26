@@ -1,5 +1,34 @@
 Welcome to the board-server wiki!
 
 # 서비스 전체 Architecture
+<center>
+<img width="818" alt="image" src="https://user-images.githubusercontent.com/79268661/204082477-54a5e87c-3fcc-44ad-9bfb-54d978da9938.png">
+</center>
 
-<img width="750" alt="image" src="https://user-images.githubusercontent.com/79268661/202648565-b453d9bf-40c4-4212-a908-95e3bae44074.png">
+## Book Server
+
+### Stack & Version
+
+
+
+### DB ERD
+
+### Reference
+
+## Auth Server
+
+### Stack Version
+
+### DB ERD
+
+### Reference
+
+## Board Server
+
+### Stack Version
+
+### DB ERD
+
+### Reference
+
+
