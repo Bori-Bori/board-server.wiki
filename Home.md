@@ -58,3 +58,7 @@ Welcome to the board-server wiki!
 
 사용자의 Auth 통신 및  사용자 정보를 총괄적으로 관리하는 Server 입니다.
 
+* [✅ BoriBori Wiki](https://simyeon-workspace.notion.site/Bori-Bori-881dcdee1688425bb8c887d637cac598)
+
+* [✅ API 명세서](https://simyeon-workspace.notion.site/API-eb991d72d50d4f5c8069334874fc6442)
+
