@@ -12,8 +12,6 @@
 
 ## Disk vs Memory
 
-위에서 언급한 "**Refresh Token**"을 저장하는 장치는 2가지가 존재합니다.
-
 1. Disk
 2. Memory
 
