@@ -89,6 +89,8 @@ Cassandra 또한 비동기 코드를 지원해줍니다.
 
 ![image](https://user-images.githubusercontent.com/79268661/206116945-f760c86c-46a9-493f-8806-a8784488e9e8.png)
 
+키스페이스, 테이블만 지킨다면 형식은 자유롭게 바뀔 수 있습니다.
+
 # Apache Cassandra 단점
 
 단점 또한 생각을 하여야했습니다.
